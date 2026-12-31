@@ -1,0 +1,9 @@
+Add your own audio files in this folder, with these exact names:
+BG Audio.mp3
+Val Audio.mp3
+Durga Audio.mp3
+
+Use actual MP3 audio (do not just rename a different format).
+The default start offsets are 10, 10 and 14 seconds as in the original project.
+If your recordings are already trimmed, set start:0 for each track in MUSIC_PLAYLIST in index.html.
+Only upload audio you have permission to share.
